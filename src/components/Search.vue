@@ -12,7 +12,7 @@ import { ref } from 'vue'
 const search = ref('')
 
 function find(event: any) {
-  alert(`Hello ${search.value}!`)
+  alert(`Вы искали ${search.value}!`)
 }
 </script>
 <style>
